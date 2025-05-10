@@ -17,7 +17,7 @@ dependencies:
   flutter_svg: ^1.1.6
 
   #Get 
-  get: ^4.7.0
+  # get: ^4.7.0
 
   # infinite scroll
   infinite_scroll_pagination: ^4.1.0

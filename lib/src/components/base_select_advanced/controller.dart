@@ -1,10 +1,10 @@
 part of base_mykiot;
 
-class SelectAdvancedController extends GetxController {
+// class SelectAdvancedController extends GetxController {
 
-  var loading = false.obs;
-  var loadingSearch = false.obs;
-}
+//   var loading = false.obs;
+//   var loadingSearch = false.obs;
+// }
 
-extension handleApi on SelectAdvancedController {
-}
+// extension handleApi on SelectAdvancedController {
+// }

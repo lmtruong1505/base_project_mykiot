@@ -72,7 +72,7 @@ class _BaseMultiSelectBoxState extends State<BaseMultiSelectBox> {
                     selectedList.isNotEmpty
                         ? const SizedBox.shrink()
                         : Text(
-                            "Chọn hình thức thanh toán".tr,
+                            "Chọn hình thức thanh toán",
                             style: p6,
                           ),
                     SingleChildScrollView(
@@ -224,9 +224,9 @@ class _DialogMultiSelectState extends State<DialogMultiSelect> {
                   Expanded(
                     flex: 1,
                     child: LeftButton(
-                      title: "Quay lại".tr,
+                      title: "Quay lại",
                       onTap: () {
-                        Get.back();
+                        Navigator.pop(context);
                       },
                       borderColor: borderColor_4,
                       largeButton: true,
@@ -237,10 +237,10 @@ class _DialogMultiSelectState extends State<DialogMultiSelect> {
                   Expanded(
                     flex: 1,
                     child: RightButton(
-                      title: "Xác nhận".tr,
+                      title: "Xác nhận",
                       onTap: () {
                         widget.selectedList?.call(list);
-                        Get.back();
+                        Navigator.pop(context);
                       },
                       largeButton: true,
                       icon: null,

@@ -40,7 +40,7 @@ class TwoButtonBox extends StatelessWidget {
           Expanded(
             flex: 1,
             child: Extrabutton(
-              title: extraTitle ?? 'Từ chối'.tr,
+              title: extraTitle ?? 'Từ chối',
               event: () {
                 extraOnTap?.call();
               },
@@ -53,7 +53,7 @@ class TwoButtonBox extends StatelessWidget {
           Expanded(
             flex: 1,
             child: MainButton(
-              title: mainTitle ?? 'Phê duyệt'.tr,
+              title: mainTitle ?? 'Phê duyệt',
               event: () {
                 isDisable ? mainOnTap?.call() : null;
               },
@@ -95,9 +95,8 @@ class LeftButton extends StatelessWidget {
           padding: padding ??
               const EdgeInsets.symmetric(horizontal: sp16, vertical: sp12),
           shape:
-          RoundedRectangleBorder(borderRadius: BorderRadius.circular(sp8)),
-          side: BorderSide(
-              color: borderColor ?? borderColor_2, width: 1)),
+              RoundedRectangleBorder(borderRadius: BorderRadius.circular(sp8)),
+          side: BorderSide(color: borderColor ?? borderColor_2, width: 1)),
       onPressed: () {
         onTap?.call();
       },
@@ -109,8 +108,7 @@ class LeftButton extends StatelessWidget {
           if (title != null)
             AutoSizeText(
               '$title',
-              style:
-              (largeButton ? h6 : p5).copyWith(
+              style: (largeButton ? h6 : p5).copyWith(
                 color: blackColor,
               ),
             )
@@ -147,7 +145,7 @@ class RightButton extends StatelessWidget {
           padding: padding ??
               const EdgeInsets.symmetric(horizontal: sp16, vertical: sp12),
           shape:
-          RoundedRectangleBorder(borderRadius: BorderRadius.circular(8))),
+              RoundedRectangleBorder(borderRadius: BorderRadius.circular(8))),
       onPressed: () {
         onTap?.call();
       },
