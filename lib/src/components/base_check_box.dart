@@ -5,10 +5,14 @@ class BaseCheckbox extends StatelessWidget {
     super.key,
     required this.value,
     required this.onChanged,
+    this.fillColor,
+    this.checkColor,
   });
 
   final bool value;
   final Function(bool? value) onChanged;
+  final Color? fillColor;
+  final Color? checkColor;
 
   @override
   Widget build(BuildContext context) {
@@ -19,7 +23,7 @@ class BaseCheckbox extends StatelessWidget {
       visualDensity: const VisualDensity(horizontal: -4, vertical: -4),
       splashRadius: sp8,
       checkColor: whiteColor,
-      fillColor: MaterialStateProperty.all(mainColor),
+      fillColor: WidgetStateProperty.all(mainColor),
       value: value,
       onChanged: (value) {
         onChanged.call(value);
