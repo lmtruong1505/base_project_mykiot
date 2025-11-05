@@ -39,7 +39,7 @@ class FloatingChatButtonState extends State<FloatingChatButton>
     if (mounted) setState(f);
   }
 
-  @override  
+  @override
   Widget build(BuildContext context) {
     return LayoutBuilder(
       builder: (BuildContext context, BoxConstraints constraints) {
@@ -98,7 +98,7 @@ Widget BuildHeplDeskButton(BuildContext context, Widget child) {
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
-                    Text("Yêu cầu hỗ trợ".tr, style: p1),
+                    const Text("Yêu cầu hỗ trợ", style: p1),
                     GestureDetector(
                       onTap: () {
                         Navigator.of(context).pop();
@@ -121,7 +121,7 @@ Widget BuildHeplDeskButton(BuildContext context, Widget child) {
                       ),
                     );
                   },
-                  title: "Gửi yêu cầu hỗ trợ".tr,
+                  title: "Gửi yêu cầu hỗ trợ",
                 ),
                 const SizedBox(height: sp16),
                 _SupportHelpDesk(
@@ -133,7 +133,7 @@ Widget BuildHeplDeskButton(BuildContext context, Widget child) {
                       ),
                     );
                   },
-                  title: "Gọi tới hỗ trợ của Long Hải".tr,
+                  title: "Gọi tới hỗ trợ của Long Hải",
                 ),
                 const SizedBox(height: sp16),
                 _SupportHelpDesk(
@@ -145,13 +145,14 @@ Widget BuildHeplDeskButton(BuildContext context, Widget child) {
                       ),
                     );
                   },
-                  title: "Gọi tới bộ phận kỹ thuật ứng dụng".tr,
+                  title: "Gọi tới bộ phận kỹ thuật ứng dụng",
                 ),
               ],
             ),
           ),
         );
-      }, child: child,
+      },
+      child: child,
     ),
   );
 }

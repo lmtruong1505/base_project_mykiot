@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
-import 'package:get/get.dart';
 import 'package:intl/date_symbol_data_local.dart';
 import 'package:intl/intl.dart';
 import 'package:syncfusion_flutter_datepicker/datepicker.dart';
@@ -192,7 +191,7 @@ class _CalendarPickerState extends State<CalendarPicker> {
                   padding: const EdgeInsets.symmetric(
                       vertical: sp12, horizontal: sp16),
                   child: Text(
-                    "Huỷ bỏ".tr,
+                    "Huỷ bỏ",
                     style: p3,
                   ),
                 ),
@@ -219,7 +218,7 @@ class _CalendarPickerState extends State<CalendarPicker> {
                   padding: const EdgeInsets.symmetric(
                       vertical: sp12, horizontal: sp16),
                   child: Text(
-                    "Xác nhận".tr,
+                    "Xác nhận",
                     style: p3.copyWith(color: whiteColor),
                   ),
                 ),

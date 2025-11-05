@@ -4,7 +4,7 @@ version: 0.0.1
 homepage:
 
 environment:
-  sdk: ">=2.17.6 <3.0.0"
+  sdk: '>=3.0.0 <4.0.0'
   flutter: ">=1.17.0"
 
 dependencies:
@@ -17,13 +17,13 @@ dependencies:
   flutter_svg: ^1.1.6
 
   #Get 
-  get:
+  # get: ^4.7.0
 
   # infinite scroll
   infinite_scroll_pagination: ^4.1.0
 
   # loading
-  loading_animation_widget: ^1.2.0+4
+  loading_animation_widget: ^1.2.1
 
   #search_bar
   material_floating_search_bar_2: ^0.5.0
@@ -32,8 +32,13 @@ dependencies:
   # modal_bottom_sheet: ^2.0.1
 
   # url_launcher
+<<<<<<< HEAD
   url_launcher: ^6.1.10
   syncfusion_flutter_datepicker: ^24.1.47
+=======
+  url_launcher: ^6.3.0
+  syncfusion_flutter_datepicker: ^27.1.58
+>>>>>>> 373e372fd65748b9642d294e1159e43c9d9bdd06
 
   # auto size button
   auto_size_text: ^3.0.0

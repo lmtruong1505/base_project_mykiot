@@ -25,7 +25,7 @@ class DialogUtils {
               children: [
                 const BaseLoading(),
                 const SizedBox(height: sp24),
-                Text('Thông báo'.tr, style: h3),
+                Text('Thông báo', style: h3),
                 const SizedBox(height: sp12),
                 Text(
                   content,

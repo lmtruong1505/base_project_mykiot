@@ -22,3 +22,9 @@ run:
 
 clean:
 	flutter clean && flutter pub get && dart run build_runner build --delete-conflicting-outputs
+
+rm:
+	flutter clean && flutter pub get && rm -rf ios/Pods ios/Podfile.lock && cd ios && pod install
+
+tree:
+	flutter pub deps > dependencies.txt
