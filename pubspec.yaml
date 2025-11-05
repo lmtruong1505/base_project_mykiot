@@ -33,7 +33,7 @@ dependencies:
 
   # url_launcher
   url_launcher: ^6.1.10
-  syncfusion_flutter_datepicker: ^20.4.44
+  syncfusion_flutter_datepicker: ^24.1.47
 
   # auto size button
   auto_size_text: ^3.0.0
